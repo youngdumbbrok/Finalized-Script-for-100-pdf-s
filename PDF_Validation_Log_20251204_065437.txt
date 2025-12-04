@@ -1,0 +1,42 @@
+========== PDF VALIDATION LOG ==========
+Timestamp: 2025-12-04 06:54:51
+Root Folder: C:\Main-PDF-Extraction
+========================================
+
+========== OVERALL SUMMARY ==========
+Total PDFs Validated: 1804
+Success: 1804
+Failed: 0
+Skipped: 0
+Total Duration: 13 sec
+=====================================
+
+
+========== IPO FOLDER ==========
+Path: C:\Main-PDF-Extraction\IPO
+Success: 615
+Failed: 0
+Skipped: 0
+Duration: 5 sec
+=====================================
+
+
+========== PCI FOLDER ==========
+Path: C:\Main-PDF-Extraction\PCI
+Success: 599
+Failed: 0
+Skipped: 0
+Duration: 3 sec
+=====================================
+
+
+========== SWI FOLDER ==========
+Path: C:\Main-PDF-Extraction\SWI
+Success: 590
+Failed: 0
+Skipped: 0
+Duration: 4 sec
+=====================================
+
+
+========== END OF LOG ==========

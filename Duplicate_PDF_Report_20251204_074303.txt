@@ -1,0 +1,1189 @@
+========== DUPLICATE PDF DETECTION REPORT ==========
+Timestamp: 2025-12-04 07:43:16
+Root Folder: C:\Main-PDF-Extraction
+====================================================
+
+========== SUMMARY ==========
+Total PDFs Scanned: 1804
+Duplicate Filenames Found: 0
+Duplicate Accounts Found: 229
+Duplicate Content Found: 0
+Scan Duration: 13 sec
+=============================
+
+
+========== DUPLICATE FILENAMES ==========
+No duplicate filenames found.
+=========================================
+
+
+========== DUPLICATE ACCOUNTS ==========
+Found 229 duplicate account(s):
+
+Account: ABRAMS (2 PDFs)
+  - Site: PCI, File: 2997_ABRAMS_DIANE.pdf
+  - Site: PCI, File: 3058_ABRAMS_ROSE.pdf
+
+Account: ALBIN (2 PDFs)
+  - Site: PCI, File: 2353_ALBIN_VIVIAN.pdf
+  - Site: SWI, File: 63_ALBIN_MARY_ELLEN.pdf
+
+Account: ALLEN (5 PDFs)
+  - Site: IPO, File: 2835_ALLEN_NOVELL.pdf
+  - Site: IPO, File: 557_ALLEN_KATHRYN.pdf
+  - Site: PCI, File: 1350_ALLEN_VERA.pdf
+  - Site: PCI, File: 2728_ALLEN_WILLIAM.pdf
+  - Site: SWI, File: 38_ALLEN_DORTHEY.pdf
+
+Account: ANDERSON (7 PDFs)
+  - Site: IPO, File: 1520_ANDERSON_DONELLA.pdf
+  - Site: IPO, File: 2555_ANDERSON_SR_ERIC.pdf
+  - Site: IPO, File: 2934_ANDERSON_SHERRY.pdf
+  - Site: PCI, File: 1263_ANDERSON_CHRISTINA.pdf
+  - Site: PCI, File: 1693_ANDERSON_GRACE.pdf
+  - Site: PCI, File: 956_ANDERSON_ROBERT.pdf
+  - Site: SWI, File: 2745_ANDERSON_DORIS.pdf
+
+Account: ANDREWS (2 PDFs)
+  - Site: IPO, File: 1165_ANDREWS_MARY.pdf
+  - Site: PCI, File: 1501_ANDREWS_STEVE.pdf
+
+Account: ARMSTRONG (2 PDFs)
+  - Site: IPO, File: 2313_ARMSTRONG_JOHN.pdf
+  - Site: SWI, File: 2351_ARMSTRONG_BEVERLY.pdf
+
+Account: BAILEY (2 PDFs)
+  - Site: PCI, File: 1060_BAILEY_KIMBERLEY.pdf
+  - Site: SWI, File: 2599_BAILEY_DAWN.pdf
+
+Account: BAKER (2 PDFs)
+  - Site: PCI, File: 2155_BAKER_STEVEN.pdf
+  - Site: SWI, File: 1743_BAKER_TOMMY.pdf
+
+Account: BARLOW (2 PDFs)
+  - Site: PCI, File: 2284_BARLOW_BARBARA.pdf
+  - Site: PCI, File: 2285_BARLOW_JOHN.pdf
+
+Account: BARNES (3 PDFs)
+  - Site: IPO, File: 1603_BARNES_LUCRECY.pdf
+  - Site: SWI, File: 1856_BARNES_JANET.pdf
+  - Site: SWI, File: 2512_BARNES_CHARLES.pdf
+
+Account: BARRETT (3 PDFs)
+  - Site: IPO, File: 2497_BARRETT_MIKE.pdf
+  - Site: IPO, File: 526_BARRETT_SANDRA.pdf
+  - Site: SWI, File: 2562_BARRETT_JAY.pdf
+
+Account: BATES (2 PDFs)
+  - Site: SWI, File: 1648_BATES_JOANNE.pdf
+  - Site: SWI, File: 2293_BATES_AL.pdf
+
+Account: BEAM (2 PDFs)
+  - Site: PCI, File: 2942_BEAM_JUNE.pdf
+  - Site: PCI, File: 2943_BEAM_RICHARD.pdf
+
+Account: BELL (3 PDFs)
+  - Site: IPO, File: 2888_BELL_SABRINA.pdf
+  - Site: IPO, File: 794_BELL_DARLENE.pdf
+  - Site: SWI, File: 281_BELL_PATRICIA.pdf
+
+Account: BELT (2 PDFs)
+  - Site: SWI, File: 129_BELT_ELIZABETH.pdf
+  - Site: SWI, File: 1553_BELT_FLOYD.pdf
+
+Account: BENO (2 PDFs)
+  - Site: PCI, File: 1143_BENO_JOHN.pdf
+  - Site: PCI, File: 2124_BENO_MARY_ANN.pdf
+
+Account: BERRY (3 PDFs)
+  - Site: IPO, File: 2245_BERRY_BILLIE.pdf
+  - Site: IPO, File: 2496_BERRY_PHILLIP.pdf
+  - Site: IPO, File: 862_BERRY_ANTHONY.pdf
+
+Account: BILLESBACH (2 PDFs)
+  - Site: SWI, File: 440_BILLESBACH_JERALD.pdf
+  - Site: SWI, File: 843_BILLESBACH_PAULINE.pdf
+
+Account: BISHOP (3 PDFs)
+  - Site: IPO, File: 1544_BISHOP_NILA.pdf
+  - Site: PCI, File: 1968_BISHOP_RICHARD.pdf
+  - Site: PCI, File: 2010_BISHOP_LORI.pdf
+
+Account: BLANCHARD (4 PDFs)
+  - Site: PCI, File: 1391_BLANCHARD_JUDY.pdf
+  - Site: PCI, File: 1489_BLANCHARD_HARVEY.pdf
+  - Site: PCI, File: 1490_BLANCHARD_CONNIE.pdf
+  - Site: PCI, File: 2064_BLANCHARD_WILLIAM.pdf
+
+Account: BOWEN (3 PDFs)
+  - Site: PCI, File: 2642_BOWEN_JUDITH.pdf
+  - Site: SWI, File: 2712_BOWEN_ALICIA.pdf
+  - Site: SWI, File: 2915_BOWEN_WILLIAM.pdf
+
+Account: BRAYMAN (3 PDFs)
+  - Site: SWI, File: 1375_BRAYMAN_DAVID.pdf
+  - Site: SWI, File: 457_BRAYMAN_SHARON.pdf
+  - Site: SWI, File: 741_BRAYMAN_LARRY.pdf
+
+Account: BROWN (11 PDFs)
+  - Site: IPO, File: 1340_BROWN_ROSCOE.pdf
+  - Site: IPO, File: 2002_BROWN_JANICE.pdf
+  - Site: IPO, File: 2242_BROWN_ANN.pdf
+  - Site: IPO, File: 2258_BROWN_LARRY.pdf
+  - Site: IPO, File: 261_BROWN_HATTIE.pdf
+  - Site: PCI, File: 1780_BROWN_CINDY.pdf
+  - Site: PCI, File: 2131_BROWN_PATRICIA.pdf
+  - Site: PCI, File: 2166_BROWN_WILLIAM.pdf
+  - Site: PCI, File: 2722_BROWN_ROBERT.pdf
+  - Site: SWI, File: 1132_BROWN_TOM.pdf
+  - Site: SWI, File: 392_BROWN_DIANNA.pdf
+
+Account: BRUNGARDT (2 PDFs)
+  - Site: IPO, File: 2780_BRUNGARDT_JOHN.pdf
+  - Site: SWI, File: 2797_BRUNGARDT_SONYA.pdf
+
+Account: BRUNT (2 PDFs)
+  - Site: IPO, File: 2147_BRUNT_KATHLEEN.pdf
+  - Site: IPO, File: 2216_BRUNT_DAVID.pdf
+
+Account: BUNNER (2 PDFs)
+  - Site: IPO, File: 2055_BUNNER_CAROLYN.pdf
+  - Site: IPO, File: 2056_BUNNER_ROYCE.pdf
+
+Account: BURNS (2 PDFs)
+  - Site: IPO, File: 2912_BURNS_KATHLEEN.pdf
+  - Site: SWI, File: 1007_BURNS_KATHLEEN.pdf
+
+Account: CAMPBELL (3 PDFs)
+  - Site: IPO, File: 1389_CAMPBELL_CATHERINE.pdf
+  - Site: IPO, File: 2279_CAMPBELL_ROBERTA.pdf
+  - Site: PCI, File: 1822_CAMPBELL_DON.pdf
+
+Account: CAMPOS (2 PDFs)
+  - Site: IPO, File: 1222_CAMPOS_VERA.pdf
+  - Site: PCI, File: 699_CAMPOS_CHERYL.pdf
+
+Account: CARR (2 PDFs)
+  - Site: PCI, File: 1712_CARR_DOUGLAS.pdf
+  - Site: PCI, File: 2334_CARR_SANDRA.pdf
+
+Account: CARTER (3 PDFs)
+  - Site: IPO, File: 2834_CARTER_CYNTHIA.pdf
+  - Site: PCI, File: 1967_CARTER_SHERRIE.pdf
+  - Site: SWI, File: 1258_CARTER_KATHLEEN.pdf
+
+Account: CASTEEL (2 PDFs)
+  - Site: PCI, File: 1719_CASTEEL_SUSAN.pdf
+  - Site: SWI, File: 1695_CASTEEL_BONNIE.pdf
+
+Account: CHAMBERS (4 PDFs)
+  - Site: IPO, File: 2887_CHAMBERS_FREDIE.pdf
+  - Site: IPO, File: 2895_CHAMBERS_CELESTINE.pdf
+  - Site: PCI, File: 2631_CHAMBERS_JESSICA.pdf
+  - Site: PCI, File: 845_CHAMBERS_ROBERT.pdf
+
+Account: CHAVES (2 PDFs)
+  - Site: SWI, File: 1249_CHAVES_LUIS.pdf
+  - Site: SWI, File: 1250_CHAVES_FAY.pdf
+
+Account: CHRISTY (2 PDFs)
+  - Site: PCI, File: 1675_CHRISTY_DONNA.pdf
+  - Site: PCI, File: 1676_CHRISTY_ROBERT.pdf
+
+Account: CLARK (7 PDFs)
+  - Site: IPO, File: 1893_CLARK_RAMONA.pdf
+  - Site: IPO, File: 3014_CLARK_KEVIN.pdf
+  - Site: IPO, File: 714_CLARK_ANNIE.pdf
+  - Site: PCI, File: 1831_CLARK_VICKI.pdf
+  - Site: PCI, File: 2073_CLARK_RICHARD.pdf
+  - Site: PCI, File: 3078_CLARK_RICKY__RICK_.pdf
+  - Site: PCI, File: 954_CLARK_EUGENE.pdf
+
+Account: CLIFFORD (2 PDFs)
+  - Site: IPO, File: 2583_CLIFFORD_JAMES.pdf
+  - Site: SWI, File: 1745_CLIFFORD_DONALD.pdf
+
+Account: COLE (3 PDFs)
+  - Site: IPO, File: 497_COLE_SANDRA.pdf
+  - Site: SWI, File: 1647_COLE_CHRISTINE.pdf
+  - Site: SWI, File: 97_COLE_JERRY.pdf
+
+Account: COLLINS (2 PDFs)
+  - Site: PCI, File: 1547_COLLINS_LISA.pdf
+  - Site: SWI, File: 521_COLLINS_CONNIE.pdf
+
+Account: COOK (2 PDFs)
+  - Site: PCI, File: 1731_COOK_BILL.pdf
+  - Site: SWI, File: 19_COOK_LARRY.pdf
+
+Account: COOPER (2 PDFs)
+  - Site: IPO, File: 211_COOPER_ANNIE_MAE.pdf
+  - Site: PCI, File: 1876_COOPER_JOHN.pdf
+
+Account: COX (2 PDFs)
+  - Site: PCI, File: 3146_COX_CAROL.pdf
+  - Site: SWI, File: 2865_COX_STACY.pdf
+
+Account: CRAMER (2 PDFs)
+  - Site: PCI, File: 1629_CRAMER_PALMA.pdf
+  - Site: SWI, File: 55_CRAMER_ROBIN.pdf
+
+Account: CROUCH (4 PDFs)
+  - Site: IPO, File: 2758_CROUCH_KRISTI.pdf
+  - Site: IPO, File: 2836_CROUCH_JUDITH.pdf
+  - Site: PCI, File: 1003_CROUCH_WILLIAM.pdf
+  - Site: SWI, File: 1782_CROUCH_PATRICIA.pdf
+
+Account: CROUSE (2 PDFs)
+  - Site: PCI, File: 2209_CROUSE_DOUGLAS.pdf
+  - Site: PCI, File: 2210_CROUSE_MARY.pdf
+
+Account: CUNNINGHAM (2 PDFs)
+  - Site: SWI, File: 1765_CUNNINGHAM_MICHAEL.pdf
+  - Site: SWI, File: 1766_CUNNINGHAM_REBECCA.pdf
+
+Account: DAVIS (8 PDFs)
+  - Site: IPO, File: 1365_DAVIS_ANNIE.pdf
+  - Site: PCI, File: 1484_DAVIS_MARY.pdf
+  - Site: PCI, File: 1917_DAVIS_LINDA.pdf
+  - Site: PCI, File: 2826_DAVIS_JEFFERY.pdf
+  - Site: PCI, File: 751_DAVIS_KAREN.pdf
+  - Site: PCI, File: 920_DAVIS_CHRISTINE.pdf
+  - Site: SWI, File: 1054_DAVIS_RUTH.pdf
+  - Site: SWI, File: 107_DAVIS_DENNIS.pdf
+
+Account: DIXON (2 PDFs)
+  - Site: IPO, File: 1864_DIXON_JACQUELINE.pdf
+  - Site: IPO, File: 480_DIXON_ANTHONY.pdf
+
+Account: DOLLEN (2 PDFs)
+  - Site: SWI, File: 1685_DOLLEN_VERNON.pdf
+  - Site: SWI, File: 1686_DOLLEN_LAVONNE.pdf
+
+Account: DOUGLAS (2 PDFs)
+  - Site: IPO, File: 991_DOUGLAS_SHIRLEY.pdf
+  - Site: PCI, File: 1725_DOUGLAS_JOAN.pdf
+
+Account: DUNCAN (3 PDFs)
+  - Site: IPO, File: 1065_DUNCAN_EMMA.pdf
+  - Site: PCI, File: 1079_DUNCAN_JOHN.pdf
+  - Site: SWI, File: 1385_DUNCAN_SR_KENNETH.pdf
+
+Account: ELMORE (2 PDFs)
+  - Site: IPO, File: 1058_ELMORE_DIANA.pdf
+  - Site: SWI, File: 850_ELMORE_DIANA.pdf
+
+Account: ERICKSON (2 PDFs)
+  - Site: SWI, File: 2795_ERICKSON_EDWIN.pdf
+  - Site: SWI, File: 3076_ERICKSON_CHRISTOPHER.pdf
+
+Account: EVANS (6 PDFs)
+  - Site: IPO, File: 2345_EVANS_JOHN.pdf
+  - Site: IPO, File: 273_EVANS_SALLY.pdf
+  - Site: IPO, File: 3113_EVANS_CONSTANCE.pdf
+  - Site: PCI, File: 1674_EVANS_DAVID.pdf
+  - Site: SWI, File: 1519_EVANS_CHARLES.pdf
+  - Site: SWI, File: 2998_EVANS_ROGER.pdf
+
+Account: EYMAN (2 PDFs)
+  - Site: IPO, File: 1964_EYMAN_KAREN.pdf
+  - Site: IPO, File: 2274_EYMAN_DONALD.pdf
+
+Account: FISCHER (2 PDFs)
+  - Site: IPO, File: 1760_FISCHER_BERNADETTE.pdf
+  - Site: SWI, File: 1619_FISCHER_BEVERLY.pdf
+
+Account: FLOWERS (2 PDFs)
+  - Site: IPO, File: 2323_FLOWERS_LEO.pdf
+  - Site: PCI, File: 2607_FLOWERS_FRANSHON.pdf
+
+Account: FOSTER (4 PDFs)
+  - Site: IPO, File: 1776_FOSTER_KIMBERLY.pdf
+  - Site: IPO, File: 1830_FOSTER_SHARON.pdf
+  - Site: PCI, File: 1008_FOSTER_BERYL.pdf
+  - Site: PCI, File: 994_FOSTER_DAVID.pdf
+
+Account: FOX (2 PDFs)
+  - Site: PCI, File: 1309_FOX_BARBARA.pdf
+  - Site: SWI, File: 2563_FOX_KENNETH.pdf
+
+Account: FREE (2 PDFs)
+  - Site: IPO, File: 1965_FREE_EARL.pdf
+  - Site: IPO, File: 402_FREE_JR_WILLIAM.pdf
+
+Account: FULLER (2 PDFs)
+  - Site: PCI, File: 1333_FULLER_RUSSELL.pdf
+  - Site: PCI, File: 2224_FULLER_JEANNIE.pdf
+
+Account: GARBER (2 PDFs)
+  - Site: PCI, File: 984_GARBER_JANICE.pdf
+  - Site: SWI, File: 663_GARBER_PATRICIA.pdf
+
+Account: GARCIA (3 PDFs)
+  - Site: IPO, File: 2603_GARCIA_JOSE.pdf
+  - Site: PCI, File: 2509_GARCIA_AIDA.pdf
+  - Site: PCI, File: 2926_GARCIA_VICTORIA.pdf
+
+Account: GATES (2 PDFs)
+  - Site: PCI, File: 2298_GATES_NANCY.pdf
+  - Site: PCI, File: 2534_GATES_DEBORAH.pdf
+
+Account: GONNERMAN (2 PDFs)
+  - Site: PCI, File: 1279_GONNERMAN_LAVERNE.pdf
+  - Site: PCI, File: 1609_GONNERMAN_ESTHER.pdf
+
+Account: GONZALES (2 PDFs)
+  - Site: IPO, File: 1160_GONZALES_CARMEN.pdf
+  - Site: PCI, File: 2164_GONZALES_KATHIE.pdf
+
+Account: GOOD (2 PDFs)
+  - Site: SWI, File: 1516_GOOD_DALE_ANN.pdf
+  - Site: SWI, File: 2505_GOOD_MARY.pdf
+
+Account: GRAHAM (5 PDFs)
+  - Site: IPO, File: 1091_GRAHAM_LORETTA.pdf
+  - Site: IPO, File: 1551_GRAHAM_MAXINE.pdf
+  - Site: IPO, File: 2409_GRAHAM_ADRIANNE.pdf
+  - Site: PCI, File: 1834_GRAHAM_THOMAS.pdf
+  - Site: SWI, File: 2061_GRAHAM_JUDITH.pdf
+
+Account: GRAVES (2 PDFs)
+  - Site: PCI, File: 1052_GRAVES_STEVE.pdf
+  - Site: PCI, File: 1233_GRAVES_RANDALL.pdf
+
+Account: GRAY (5 PDFs)
+  - Site: IPO, File: 1758_GRAY_KAREN.pdf
+  - Site: IPO, File: 2901_GRAY_VICTORIA.pdf
+  - Site: PCI, File: 1099_GRAY_LINDA.pdf
+  - Site: PCI, File: 2567_GRAY_CYNTHIA.pdf
+  - Site: SWI, File: 382_GRAY_MICHAEL.pdf
+
+Account: GREEN (3 PDFs)
+  - Site: IPO, File: 963_GREEN_RUBY.pdf
+  - Site: PCI, File: 1946_GREEN_MARY.pdf
+  - Site: PCI, File: 2953_GREEN_CAROL.pdf
+
+Account: HALL (7 PDFs)
+  - Site: IPO, File: 1071_HALL_KATHERINE.pdf
+  - Site: PCI, File: 1409_HALL_JUNE.pdf
+  - Site: PCI, File: 2118_HALL_DENISE.pdf
+  - Site: PCI, File: 2628_HALL_GWENDOLYN.pdf
+  - Site: SWI, File: 1384_HALL_DONALD.pdf
+  - Site: SWI, File: 989_HALL_SHIRLEY.pdf
+  - Site: SWI, File: 990_HALL_CARL.pdf
+
+Account: HAMILTON (2 PDFs)
+  - Site: PCI, File: 1656_HAMILTON_CARL.pdf
+  - Site: SWI, File: 2945_HAMILTON_FRANCINE.pdf
+
+Account: HANSEN (3 PDFs)
+  - Site: SWI, File: 2609_HANSEN_PATRICIA.pdf
+  - Site: SWI, File: 2889_HANSEN_ROBERT.pdf
+  - Site: SWI, File: 370_HANSEN_JUDITH.pdf
+
+Account: HARRIS (5 PDFs)
+  - Site: IPO, File: 1682_HARRIS_BARBARA.pdf
+  - Site: IPO, File: 1936_HARRIS_JOHN.pdf
+  - Site: IPO, File: 594_HARRIS_LUEBERTA.pdf
+  - Site: PCI, File: 1596_HARRIS_DEBRA.pdf
+  - Site: SWI, File: 2127_HARRIS_SHERRY.pdf
+
+Account: HARRISON (3 PDFs)
+  - Site: IPO, File: 1805_HARRISON_JR_HARRY.pdf
+  - Site: IPO, File: 350_HARRISON_CAROL.pdf
+  - Site: IPO, File: 600_HARRISON_ELSIE.pdf
+
+Account: HART (4 PDFs)
+  - Site: PCI, File: 1197_HART_WILLIAM.pdf
+  - Site: PCI, File: 2117_HART_MICHAEL.pdf
+  - Site: PCI, File: 2149_HART_BRENDA.pdf
+  - Site: PCI, File: 2156_HART_BRIAN.pdf
+
+Account: HARVEY (3 PDFs)
+  - Site: IPO, File: 1456_HARVEY_ROBERTA.pdf
+  - Site: IPO, File: 2547_HARVEY_EDWARD.pdf
+  - Site: PCI, File: 2789_HARVEY_SR_CRAIG.pdf
+
+Account: HATHAWAY (3 PDFs)
+  - Site: PCI, File: 1927_HATHAWAY_MARJORIE.pdf
+  - Site: SWI, File: 153_HATHAWAY_ROBERT.pdf
+  - Site: SWI, File: 588_HATHAWAY_SANDRA.pdf
+
+Account: HAWORTH (2 PDFs)
+  - Site: IPO, File: 2303_HAWORTH__JR_ROBERT.pdf
+  - Site: SWI, File: 1500_HAWORTH_ESTHER.pdf
+
+Account: HAYES (3 PDFs)
+  - Site: IPO, File: 2324_HAYES_GERALD.pdf
+  - Site: PCI, File: 1527_HAYES_MAIRELAINE.pdf
+  - Site: SWI, File: 1364_HAYES__SR._DONALD.pdf
+
+Account: HEMBREE (2 PDFs)
+  - Site: SWI, File: 1033_HEMBREE_MARILYN.pdf
+  - Site: SWI, File: 124_HEMBREE_ORIAN.pdf
+
+Account: HENDERSON (3 PDFs)
+  - Site: IPO, File: 1156_HENDERSON_JAMES.pdf
+  - Site: PCI, File: 863_HENDERSON_EDNA.pdf
+  - Site: SWI, File: 2087_HENDERSON_MAUREEN.pdf
+
+Account: HENRY (3 PDFs)
+  - Site: PCI, File: 2373_HENRY_CONNIE.pdf
+  - Site: SWI, File: 1461_HENRY_BARBARA.pdf
+  - Site: SWI, File: 2927_HENRY_JOHN.pdf
+
+Account: HERNANDEZ (2 PDFs)
+  - Site: IPO, File: 3062_HERNANDEZ_AUDREY.pdf
+  - Site: SWI, File: 2935_HERNANDEZ_DAVID.pdf
+
+Account: HIGGINS (5 PDFs)
+  - Site: PCI, File: 2017_HIGGINS_DONNA.pdf
+  - Site: PCI, File: 860_HIGGINS_RALPH.pdf
+  - Site: SWI, File: 1912_HIGGINS_BLAIR.pdf
+  - Site: SWI, File: 2695_HIGGINS_CECILE.pdf
+  - Site: SWI, File: 2932_HIGGINS_PHILIP.pdf
+
+Account: HILL (2 PDFs)
+  - Site: IPO, File: 2429_HILL_LYNDA.pdf
+  - Site: IPO, File: 2584_HILL_SHEILA.pdf
+
+Account: HODTWALKER (2 PDFs)
+  - Site: SWI, File: 1558_HODTWALKER_MICHAEL.pdf
+  - Site: SWI, File: 1559_HODTWALKER_MARALYN.pdf
+
+Account: HOGAN (2 PDFs)
+  - Site: IPO, File: 2044_HOGAN_SHIRLEY.pdf
+  - Site: IPO, File: 2045_HOGAN_JOHN.pdf
+
+Account: HOLMES (3 PDFs)
+  - Site: IPO, File: 1422_HOLMES_DAWN.pdf
+  - Site: PCI, File: 3001_HOLMES_REGINA.pdf
+  - Site: SWI, File: 2214_HOLMES_KATHLEEN.pdf
+
+Account: HOLT (2 PDFs)
+  - Site: IPO, File: 1918_HOLT_LAURIE.pdf
+  - Site: SWI, File: 2251_HOLT_KATHLEEN.pdf
+
+Account: HOUSH (2 PDFs)
+  - Site: SWI, File: 1514_HOUSH_DANNY.pdf
+  - Site: SWI, File: 1738_HOUSH_JULIE.pdf
+
+Account: HUDSON (3 PDFs)
+  - Site: PCI, File: 2079_HUDSON_MILDRIDGE.pdf
+  - Site: SWI, File: 2833_HUDSON_PATRICE.pdf
+  - Site: SWI, File: 662_HUDSON_FLOYD.pdf
+
+Account: HUGHES (2 PDFs)
+  - Site: PCI, File: 2985_HUGHES_DEE.pdf
+  - Site: SWI, File: 2105_HUGHES_JUNE.pdf
+
+Account: HUNT (2 PDFs)
+  - Site: IPO, File: 1784_HUNT_TAMEY.pdf
+  - Site: PCI, File: 2552_HUNT_BOURG_BUNNY.pdf
+
+Account: HUPP (2 PDFs)
+  - Site: IPO, File: 1691_HUPP_DEANNA.pdf
+  - Site: PCI, File: 1842_HUPP_SHIRLEY.pdf
+
+Account: HURD (2 PDFs)
+  - Site: SWI, File: 106_HURD_MARIA.pdf
+  - Site: SWI, File: 732_HURD_SAMUEL.pdf
+
+Account: JACKSON (6 PDFs)
+  - Site: IPO, File: 2450_JACKSON_ERNEST.pdf
+  - Site: IPO, File: 349_JACKSON_VICTOR.pdf
+  - Site: PCI, File: 2125_JACKSON_NORMA.pdf
+  - Site: PCI, File: 2308_JACKSON_HENRY.pdf
+  - Site: PCI, File: 2589_JACKSON_LEWIS.pdf
+  - Site: SWI, File: 2946_JACKSON_RODNEY.pdf
+
+Account: JAMES (4 PDFs)
+  - Site: IPO, File: 1090_JAMES_ERNESTINE.pdf
+  - Site: IPO, File: 1550_JAMES_LEROY.pdf
+  - Site: PCI, File: 1055_JAMES_CLAUDIA.pdf
+  - Site: SWI, File: 1664_JAMES_NANCY.pdf
+
+Account: JENKINS (3 PDFs)
+  - Site: IPO, File: 2991_JENKINS_ORLANDIS.pdf
+  - Site: SWI, File: 81_JENKINS_CLEO.pdf
+  - Site: SWI, File: 82_JENKINS_MARCELLA.pdf
+
+Account: JENNINGS (2 PDFs)
+  - Site: IPO, File: 1641_JENNINGS_LAVORA.pdf
+  - Site: SWI, File: 1736_JENNINGS_GEOFFREY.pdf
+
+Account: JENSEN (6 PDFs)
+  - Site: IPO, File: 1211_JENSEN_BEVERLY.pdf
+  - Site: IPO, File: 303_JENSEN_THERESE.pdf
+  - Site: IPO, File: 359_JENSEN_MARIAN.pdf
+  - Site: SWI, File: 3010_JENSEN_DONNA.pdf
+  - Site: SWI, File: 513_JENSEN_CLAUDEAN.pdf
+  - Site: SWI, File: 539_JENSEN_HAROLD.pdf
+
+Account: JOHNSON (20 PDFs)
+  - Site: IPO, File: 1855_JOHNSON_WILLIE.pdf
+  - Site: IPO, File: 2038_JOHNSON_BERTHAJEAN.pdf
+  - Site: IPO, File: 2929_JOHNSON_DARWIN.pdf
+  - Site: IPO, File: 2966_JOHNSON_SARAH.pdf
+  - Site: IPO, File: 537_JOHNSON_ROSETTA.pdf
+  - Site: IPO, File: 602_JOHNSON_NETTYE.pdf
+  - Site: IPO, File: 718_JOHNSON_BERNICE.pdf
+  - Site: IPO, File: 979_JOHNSON_ABBY.pdf
+  - Site: PCI, File: 1056_JOHNSON_LINDA.pdf
+  - Site: PCI, File: 1529_JOHNSON_PATRICIA.pdf
+  - Site: PCI, File: 1746_JOHNSON_VERNA.pdf
+  - Site: PCI, File: 1982_JOHNSON_RANEE.pdf
+  - Site: PCI, File: 2311_JOHNSON_SHEILA.pdf
+  - Site: PCI, File: 2456_JOHNSON_STEVEN.pdf
+  - Site: PCI, File: 701_JOHNSON_MARIE.pdf
+  - Site: SWI, File: 1564_JOHNSON_ALONZO.pdf
+  - Site: SWI, File: 1872_JOHNSON_JORETTA.pdf
+  - Site: SWI, File: 2057_JOHNSON_RUTH.pdf
+  - Site: SWI, File: 2691_JOHNSON_TERRY.pdf
+  - Site: SWI, File: 475_JOHNSON_DANIEL.pdf
+
+Account: JONES (10 PDFs)
+  - Site: IPO, File: 1124_JONES_SR_GILBERT.pdf
+  - Site: IPO, File: 2994_JONES_ERNESTINE.pdf
+  - Site: IPO, File: 763_JONES_JUANITA.pdf
+  - Site: PCI, File: 1713_JONES_ALBERT.pdf
+  - Site: PCI, File: 2489_JONES_DELORES.pdf
+  - Site: PCI, File: 2618_JONES_BONNIE.pdf
+  - Site: PCI, File: 739_JONES_LESTER.pdf
+  - Site: PCI, File: 868_JONES_WILLA.pdf
+  - Site: SWI, File: 104_JONES_PHYLLIS.pdf
+  - Site: SWI, File: 645_JONES_JACKIE.pdf
+
+Account: JUDKINS (2 PDFs)
+  - Site: SWI, File: 2940_JUDKINS_TIMOTHY.pdf
+  - Site: SWI, File: 3118_JUDKINS_LINDA.pdf
+
+Account: JUST (2 PDFs)
+  - Site: PCI, File: 2186_JUST_SHERRY.pdf
+  - Site: PCI, File: 2187_JUST_PAUL.pdf
+
+Account: KENNEDY (3 PDFs)
+  - Site: PCI, File: 1482_KENNEDY_SHERYL.pdf
+  - Site: SWI, File: 1843_KENNEDY_MICHAEL.pdf
+  - Site: SWI, File: 1881_KENNEDY_DEBORAH.pdf
+
+Account: KING (3 PDFs)
+  - Site: IPO, File: 214_KING_JAMES.pdf
+  - Site: IPO, File: 2296_KING_JEFFREY.pdf
+  - Site: IPO, File: 2492_KING_ROSEMARIE.pdf
+
+Account: KIRK (2 PDFs)
+  - Site: IPO, File: 1480_KIRK_GARY.pdf
+  - Site: SWI, File: 2180_KIRK_TINA.pdf
+
+Account: KNECHT (2 PDFs)
+  - Site: IPO, File: 1315_KNECHT_HARRY.pdf
+  - Site: IPO, File: 1322_KNECHT_LAVERNE.pdf
+
+Account: KRAMER (2 PDFs)
+  - Site: PCI, File: 2120_KRAMER_MARK.pdf
+  - Site: SWI, File: 1237_KRAMER_MARY.pdf
+
+Account: KRUSE (2 PDFs)
+  - Site: PCI, File: 1270_KRUSE_JOHN.pdf
+  - Site: SWI, File: 1880_KRUSE_SUSAN.pdf
+
+Account: KULPER (2 PDFs)
+  - Site: IPO, File: 1975_KULPER_EDWARD.pdf
+  - Site: IPO, File: 2672_KULPER_LETA.pdf
+
+Account: LEE (5 PDFs)
+  - Site: IPO, File: 2554_LEE_BRUCE.pdf
+  - Site: IPO, File: 2878_LEE_MICHELLE.pdf
+  - Site: SWI, File: 1285_LEE_LINDA.pdf
+  - Site: SWI, File: 1853_LEE_CAROLINE.pdf
+  - Site: SWI, File: 393_LEE_VIVIAN.pdf
+
+Account: LEWIS (2 PDFs)
+  - Site: IPO, File: 2504_LEWIS_CAROLYN.pdf
+  - Site: IPO, File: 2687_LEWIS_JACLYN.pdf
+
+Account: LIVINGSTON (2 PDFs)
+  - Site: IPO, File: 1319_LIVINGSTON_ELIJAH.pdf
+  - Site: IPO, File: 932_LIVINGSTON_CYNTHIA.pdf
+
+Account: LOGAN (2 PDFs)
+  - Site: SWI, File: 2389_LOGAN_MYNETTE.pdf
+  - Site: SWI, File: 2788_LOGAN_JENNY.pdf
+
+Account: LONG (3 PDFs)
+  - Site: IPO, File: 2825_LONG_VALERIE.pdf
+  - Site: PCI, File: 2814_LONG_BRENDA.pdf
+  - Site: SWI, File: 941_LONG_SHIRLEY.pdf
+
+Account: LYNCH (3 PDFs)
+  - Site: IPO, File: 3082_LYNCH_RICKIE.pdf
+  - Site: PCI, File: 1602_LYNCH_EDWARD.pdf
+  - Site: SWI, File: 1256_LYNCH_PELIKAN_ANNA.pdf
+
+Account: MADISON (3 PDFs)
+  - Site: IPO, File: 587_MADISON_BEVERLY.pdf
+  - Site: PCI, File: 1157_MADISON_EDWARD.pdf
+  - Site: PCI, File: 1373_MADISON_JANET.pdf
+
+Account: MARTIN (3 PDFs)
+  - Site: SWI, File: 1722_MARTIN_MCKIEL_CYNTHIA.pdf
+  - Site: SWI, File: 2529_MARTIN_NANCY.pdf
+  - Site: SWI, File: 2694_MARTIN_DANIEL.pdf
+
+Account: MARTINEZ (4 PDFs)
+  - Site: IPO, File: 2439_MARTINEZ_HILDA.pdf
+  - Site: IPO, File: 2490_MARTINEZ_HELEN.pdf
+  - Site: IPO, File: 2931_MARTINEZ_ELEANOR.pdf
+  - Site: PCI, File: 2636_MARTINEZ_RICKIE.pdf
+
+Account: MASON (2 PDFs)
+  - Site: IPO, File: 2168_MASON_JUDY.pdf
+  - Site: SWI, File: 1570_MASON_KAREN.pdf
+
+Account: MATA (2 PDFs)
+  - Site: PCI, File: 1096_MATA_GENARO.pdf
+  - Site: SWI, File: 3040_MATA_STEVEN.pdf
+
+Account: MATTHEWS (2 PDFs)
+  - Site: IPO, File: 1769_MATTHEWS_DEBRA.pdf
+  - Site: SWI, File: 1739_MATTHEWS_DONALD.pdf
+
+Account: MAYO (2 PDFs)
+  - Site: SWI, File: 2477_MAYO_THELMA.pdf
+  - Site: SWI, File: 2807_MAYO_JEFFREY.pdf
+
+Account: MCFADDEN (2 PDFs)
+  - Site: PCI, File: 1404_MCFADDEN_RONALD.pdf
+  - Site: PCI, File: 2551_MCFADDEN_TAMI.pdf
+
+Account: MCINTOSH (4 PDFs)
+  - Site: IPO, File: 2248_MCINTOSH_JAY.pdf
+  - Site: IPO, File: 601_MCINTOSH_THELMA.pdf
+  - Site: IPO, File: 725_MCINTOSH_MARILYN.pdf
+  - Site: SWI, File: 313_MCINTOSH_MARILYN.pdf
+
+Account: MCKAY (2 PDFs)
+  - Site: SWI, File: 335_MCKAY_CAROL.pdf
+  - Site: SWI, File: 336_MCKAY_NEWELL.pdf
+
+Account: MENDENHALL (2 PDFs)
+  - Site: PCI, File: 1368_MENDENHALL_SUSAN.pdf
+  - Site: PCI, File: 2752_MENDENHALL_RANDY.pdf
+
+Account: MEYER (2 PDFs)
+  - Site: PCI, File: 1415_MEYER_IRMGARD.pdf
+  - Site: PCI, File: 1440_MEYER_MARY.pdf
+
+Account: MILLER (9 PDFs)
+  - Site: IPO, File: 1807_MILLER_JAMES.pdf
+  - Site: IPO, File: 2388_MILLER_FRANKCEAL.pdf
+  - Site: IPO, File: 275_MILLER_CHARLES_ETTA.pdf
+  - Site: IPO, File: 2993_MILLER_SANDRA.pdf
+  - Site: PCI, File: 2121_MILLER_SUSAN.pdf
+  - Site: PCI, File: 2756_MILLER_RONALD.pdf
+  - Site: PCI, File: 740_MILLER_HELEN.pdf
+  - Site: SWI, File: 1382_MILLER_ANGELINE.pdf
+  - Site: SWI, File: 378_MILLER_CECELIA.pdf
+
+Account: MOHENG (2 PDFs)
+  - Site: SWI, File: 2802_MOHENG_LARRY.pdf
+  - Site: SWI, File: 2803_MOHENG_JANET.pdf
+
+Account: MOORE (4 PDFs)
+  - Site: IPO, File: 2161_MOORE_DAVID.pdf
+  - Site: PCI, File: 1334_MOORE_JANIE.pdf
+  - Site: SWI, File: 1115_MOORE_DAVID.pdf
+  - Site: SWI, File: 1723_MOORE_ANNA.pdf
+
+Account: MORGAN (4 PDFs)
+  - Site: IPO, File: 1014_MORGAN_DELORES.pdf
+  - Site: PCI, File: 1991_MORGAN_GARY.pdf
+  - Site: PCI, File: 3088_MORGAN_JOSIE.pdf
+  - Site: SWI, File: 1569_MORGAN_BARBARA.pdf
+
+Account: MORRISON (3 PDFs)
+  - Site: IPO, File: 505_MORRISON_DOROTHY.pdf
+  - Site: PCI, File: 2478_MORRISON_TIEKA.pdf
+  - Site: PCI, File: 2479_MORRISON_TIMOTHY.pdf
+
+Account: MUSGROVE (2 PDFs)
+  - Site: SWI, File: 415_MUSGROVE_DEBRA.pdf
+  - Site: SWI, File: 697_MUSGROVE_GARY.pdf
+
+Account: MYERS (3 PDFs)
+  - Site: PCI, File: 2871_MYERS_EDWARD.pdf
+  - Site: SWI, File: 1841_MYERS_MARYBETH.pdf
+  - Site: SWI, File: 2020_MYERS_KIMBERLY.pdf
+
+Account: NAGUNST (2 PDFs)
+  - Site: SWI, File: 1226_NAGUNST_DEBRA.pdf
+  - Site: SWI, File: 1971_NAGUNST_RICKY.pdf
+
+Account: NELSON (6 PDFs)
+  - Site: IPO, File: 1193_NELSON_LEROY.pdf
+  - Site: IPO, File: 1369_NELSON_CYNTHIA.pdf
+  - Site: IPO, File: 459_NELSON_ARTHALETA.pdf
+  - Site: PCI, File: 2415_NELSON_JOHN.pdf
+  - Site: PCI, File: 2663_NELSON_ROSETTA.pdf
+  - Site: SWI, File: 2086_NELSON_DIANE.pdf
+
+Account: NEUMANN (2 PDFs)
+  - Site: IPO, File: 997_NEUMANN_ELLA.pdf
+  - Site: SWI, File: 1781_NEUMANN_PAUL.pdf
+
+Account: NICHOLS (4 PDFs)
+  - Site: IPO, File: 2115_NICHOLS_GENEVA.pdf
+  - Site: PCI, File: 717_NICHOLS_KATHY.pdf
+  - Site: SWI, File: 411_NICHOLS_CHARLES.pdf
+  - Site: SWI, File: 412_NICHOLS_OPAL.pdf
+
+Account: ODELL (2 PDFs)
+  - Site: SWI, File: 2176_ODELL_RONALD.pdf
+  - Site: SWI, File: 2230_ODELL_ANN.pdf
+
+Account: OLSEN (2 PDFs)
+  - Site: SWI, File: 1135_OLSEN_RODNEY.pdf
+  - Site: SWI, File: 2309_OLSEN_CATHERINE.pdf
+
+Account: OLSON (4 PDFs)
+  - Site: PCI, File: 1545_OLSON_RICHARD.pdf
+  - Site: PCI, File: 1960_OLSON_KATHRYN.pdf
+  - Site: PCI, File: 778_OLSON_SONJA.pdf
+  - Site: SWI, File: 527_OLSON_MINA.pdf
+
+Account: OLVERA (2 PDFs)
+  - Site: IPO, File: 2705_OLVERA_TRUDY.pdf
+  - Site: IPO, File: 3140_OLVERA_ADRIANNE.pdf
+
+Account: PALMER (2 PDFs)
+  - Site: IPO, File: 922_PALMER_MARY.pdf
+  - Site: SWI, File: 1937_PALMER_LINDA.pdf
+
+Account: PALS (2 PDFs)
+  - Site: PCI, File: 1411_PALS_ELDON.pdf
+  - Site: PCI, File: 1412_PALS_LOLA.pdf
+
+Account: PARKER (2 PDFs)
+  - Site: IPO, File: 2598_PARKER_LISA.pdf
+  - Site: SWI, File: 418_PARKER_HARLAN.pdf
+
+Account: PATTON (2 PDFs)
+  - Site: PCI, File: 1425_PATTON_JUNE.pdf
+  - Site: PCI, File: 1871_PATTON_TERESSIE.pdf
+
+Account: PAYTON (2 PDFs)
+  - Site: IPO, File: 2025_PAYTON_WILLIAM.pdf
+  - Site: PCI, File: 2793_PAYTON_JANET.pdf
+
+Account: PEASE (2 PDFs)
+  - Site: IPO, File: 1645_PEASE_ROBERT.pdf
+  - Site: IPO, File: 332_PEASE_MARY_JANE.pdf
+
+Account: PECK (2 PDFs)
+  - Site: PCI, File: 2828_PECK_MARK.pdf
+  - Site: SWI, File: 70_PECK_ROSE.pdf
+
+Account: PETERSEN (3 PDFs)
+  - Site: IPO, File: 2897_PETERSEN_CHRISTINE.pdf
+  - Site: IPO, File: 2965_PETERSEN_MARY.pdf
+  - Site: SWI, File: 2988_PETERSEN_BARBARA.pdf
+
+Account: PETERSON (4 PDFs)
+  - Site: IPO, File: 1915_PETERSON_DOLORES.pdf
+  - Site: IPO, File: 781_PETERSON_EUGENE.pdf
+  - Site: PCI, File: 1891_PETERSON_JENELL.pdf
+  - Site: SWI, File: 3131_PETERSON_TERESA.pdf
+
+Account: PHILLIPS (5 PDFs)
+  - Site: PCI, File: 1562_PHILLIPS_ADINA.pdf
+  - Site: PCI, File: 1563_PHILLIPS_RONALD.pdf
+  - Site: PCI, File: 3122_PHILLIPS_EARL.pdf
+  - Site: SWI, File: 18_PHILLIPS_FREDERICK.pdf
+  - Site: SWI, File: 296_PHILLIPS_JULIA.pdf
+
+Account: PLESSNER (2 PDFs)
+  - Site: IPO, File: 1379_PLESSNER_ROSE.pdf
+  - Site: IPO, File: 1847_PLESSNER_DALE.pdf
+
+Account: PORTER (3 PDFs)
+  - Site: PCI, File: 1476_PORTER_WILLIAM.pdf
+  - Site: PCI, File: 2549_PORTER_MARILYN.pdf
+  - Site: SWI, File: 2212_PORTER_WAYNE.pdf
+
+Account: POWELL (2 PDFs)
+  - Site: PCI, File: 2556_POWELL_KATHLEEN.pdf
+  - Site: PCI, File: 3035_POWELL_SHEILA.pdf
+
+Account: QUAKENBUSH (2 PDFs)
+  - Site: SWI, File: 2222_QUAKENBUSH_ROY.pdf
+  - Site: SWI, File: 99_QUAKENBUSH_FRANKLIN.pdf
+
+Account: QUINN (2 PDFs)
+  - Site: PCI, File: 1478_QUINN_DARLENE.pdf
+  - Site: PCI, File: 1479_QUINN_THOMAS.pdf
+
+Account: RAMIREZ (2 PDFs)
+  - Site: IPO, File: 667_RAMIREZ_MANUEL.pdf
+  - Site: IPO, File: 911_RAMIREZ_BARRERA_BENIGNO.pdf
+
+Account: RASMUSSEN (2 PDFs)
+  - Site: IPO, File: 2157_RASMUSSEN_VELMA.pdf
+  - Site: SWI, File: 649_RASMUSSEN_LENORA.pdf
+
+Account: RAYL (2 PDFs)
+  - Site: PCI, File: 1884_RAYL_MARION.pdf
+  - Site: PCI, File: 2007_RAYL_SHIRLEY.pdf
+
+Account: REDMOND (2 PDFs)
+  - Site: PCI, File: 1859_REDMOND_WILLIE.pdf
+  - Site: SWI, File: 2748_REDMOND_KRISTY.pdf
+
+Account: REED (2 PDFs)
+  - Site: SWI, File: 1129_REED_EILEEN.pdf
+  - Site: SWI, File: 2899_REED_WINIFRED.pdf
+
+Account: REYNOLDS (3 PDFs)
+  - Site: PCI, File: 1850_REYNOLDS_JEFFREY.pdf
+  - Site: SWI, File: 2558_REYNOLDS_JEFFREY.pdf
+  - Site: SWI, File: 2951_REYNOLDS_AL.pdf
+
+Account: RHOADES (2 PDFs)
+  - Site: IPO, File: 299_RHOADES_VALERIA.pdf
+  - Site: SWI, File: 437_RHOADES_GERALDINE.pdf
+
+Account: RHOADS (2 PDFs)
+  - Site: PCI, File: 1793_RHOADS_JOSEPHINE.pdf
+  - Site: PCI, File: 1794_RHOADS_ROGER.pdf
+
+Account: RICE (2 PDFs)
+  - Site: IPO, File: 338_RICE_BILLIE.pdf
+  - Site: PCI, File: 1909_RICE_RAYMOND.pdf
+
+Account: RIGGS (2 PDFs)
+  - Site: SWI, File: 1307_RIGGS_EDDY.pdf
+  - Site: SWI, File: 2103_RIGGS_RHONDA.pdf
+
+Account: RIVERA (2 PDFs)
+  - Site: PCI, File: 1560_RIVERA_JOE.pdf
+  - Site: PCI, File: 1561_RIVERA_LINDA.pdf
+
+Account: ROBBINS (2 PDFs)
+  - Site: IPO, File: 2511_ROBBINS_CLIFFORD.pdf
+  - Site: SWI, File: 1825_ROBBINS_LYNN.pdf
+
+Account: ROBERTS (2 PDFs)
+  - Site: IPO, File: 168_ROBERTS_CATHERINE.pdf
+  - Site: SWI, File: 1638_ROBERTS_PETER.pdf
+
+Account: ROBINSON (3 PDFs)
+  - Site: IPO, File: 2437_ROBINSON_JR._RONALD.pdf
+  - Site: IPO, File: 2461_ROBINSON_DEBORAH.pdf
+  - Site: PCI, File: 2165_ROBINSON_RICKY.pdf
+
+Account: ROGERS (3 PDFs)
+  - Site: IPO, File: 1910_ROGERS_WILLIAM.pdf
+  - Site: IPO, File: 578_ROGERS_NORMA.pdf
+  - Site: PCI, File: 3138_ROGERS_JAMES.pdf
+
+Account: ROSS (5 PDFs)
+  - Site: IPO, File: 2451_ROSS_JULIA.pdf
+  - Site: IPO, File: 3055_ROSS_MICHAEL.pdf
+  - Site: IPO, File: 847_ROSS_ELOISE.pdf
+  - Site: SWI, File: 105_ROSS_EDWARD.pdf
+  - Site: SWI, File: 2648_ROSS_ERMA.pdf
+
+Account: ROY (2 PDFs)
+  - Site: IPO, File: 589_ROY_JR_ERNEST.pdf
+  - Site: IPO, File: 627_ROY_ROBERT.pdf
+
+Account: RUCKMAN (2 PDFs)
+  - Site: SWI, File: 1787_RUCKMAN_VICTOR.pdf
+  - Site: SWI, File: 2290_RUCKMAN_KATHRYN.pdf
+
+Account: RYAN (3 PDFs)
+  - Site: IPO, File: 579_RYAN_KATHLEEN.pdf
+  - Site: SWI, File: 1146_RYAN_NANCY.pdf
+  - Site: SWI, File: 1147_RYAN_GERALD.pdf
+
+Account: SALINAS (2 PDFs)
+  - Site: PCI, File: 2339_SALINAS_PEDRO.pdf
+  - Site: PCI, File: 3061_SALINAS_HERNANDEZ_MARIA.pdf
+
+Account: SANDERS (4 PDFs)
+  - Site: IPO, File: 1688_SANDERS_BETTY.pdf
+  - Site: IPO, File: 219_SANDERS_LUVENIA.pdf
+  - Site: PCI, File: 2819_SANDERS_TODD.pdf
+  - Site: SWI, File: 2422_SANDERS_ROBIN.pdf
+
+Account: SAWYER (2 PDFs)
+  - Site: PCI, File: 938_SAWYER_CHESTER.pdf
+  - Site: SWI, File: 2725_SAWYER_JOSEPH.pdf
+
+Account: SCHEUERMANN (2 PDFs)
+  - Site: PCI, File: 1082_SCHEUERMANN_CHARLES.pdf
+  - Site: PCI, File: 1083_SCHEUERMANN_TERESA.pdf
+
+Account: SCHMITT (2 PDFs)
+  - Site: IPO, File: 646_SCHMITT_CHANTELLE.pdf
+  - Site: SWI, File: 2860_SCHMITT_BETTY.pdf
+
+Account: SCHULTZ (6 PDFs)
+  - Site: IPO, File: 1494_SCHULTZ_LADONA.pdf
+  - Site: IPO, File: 1495_SCHULTZ_RANDALL.pdf
+  - Site: PCI, File: 1524_SCHULTZ_BRENDA.pdf
+  - Site: SWI, File: 2262_SCHULTZ_DANIEL.pdf
+  - Site: SWI, File: 2643_SCHULTZ_ROBERT.pdf
+  - Site: SWI, File: 456_SCHULTZ_ALICE.pdf
+
+Account: SCOTT (3 PDFs)
+  - Site: IPO, File: 901_SCOTT_PEGGY.pdf
+  - Site: IPO, File: 906_SCOTT_MICHAEL.pdf
+  - Site: SWI, File: 2883_SCOTT_CAROLYN.pdf
+
+Account: SEVERN (2 PDFs)
+  - Site: SWI, File: 1814_SEVERN_EDNA.pdf
+  - Site: SWI, File: 2625_SEVERN_KATHRYN.pdf
+
+Account: SHAFFER (2 PDFs)
+  - Site: IPO, File: 628_SHAFFER_ROSE.pdf
+  - Site: SWI, File: 3079_SHAFFER_JULIE.pdf
+
+Account: SIMMONS (4 PDFs)
+  - Site: PCI, File: 2986_SIMMONS_THOMAS.pdf
+  - Site: SWI, File: 2531_SIMMONS_LORI.pdf
+  - Site: SWI, File: 2667_SIMMONS_KERRY.pdf
+  - Site: SWI, File: 2668_SIMMONS_TOM.pdf
+
+Account: SMITH (22 PDFs)
+  - Site: IPO, File: 1016_SMITH_NANCY.pdf
+  - Site: IPO, File: 1229_SMITH_PEARL.pdf
+  - Site: IPO, File: 1268_SMITH_CHERYL.pdf
+  - Site: IPO, File: 1639_SMITH_LAUREL.pdf
+  - Site: IPO, File: 2407_SMITH_ROBERT.pdf
+  - Site: IPO, File: 2602_SMITH_LAWRENCE.pdf
+  - Site: IPO, File: 615_SMITH_MATTIE.pdf
+  - Site: IPO, File: 704_SMITH_JT.pdf
+  - Site: IPO, File: 980_SMITH_ELOISE.pdf
+  - Site: PCI, File: 1371_SMITH_MARIE.pdf
+  - Site: PCI, File: 1800_SMITH_JUANITA.pdf
+  - Site: PCI, File: 1862_SMITH_BEVERLY.pdf
+  - Site: PCI, File: 2091_SMITH_JUDY.pdf
+  - Site: PCI, File: 2733_SMITH_JUDY_J.pdf
+  - Site: PCI, File: 760_SMITH_MARGO.pdf
+  - Site: PCI, File: 882_SMITH_RAYMOND.pdf
+  - Site: SWI, File: 1167_SMITH_FREDRICK.pdf
+  - Site: SWI, File: 1572_SMITH_NANCY.pdf
+  - Site: SWI, File: 1651_SMITH_FRANCES.pdf
+  - Site: SWI, File: 2617_SMITH_PATRICK.pdf
+  - Site: SWI, File: 2777_SMITH_FLORENCE.pdf
+  - Site: SWI, File: 432_SMITH_ROGER.pdf
+
+Account: SMITHBERG (2 PDFs)
+  - Site: IPO, File: 2034_SMITHBERG_DIANNE.pdf
+  - Site: IPO, File: 886_SMITHBERG_KIMBERLY.pdf
+
+Account: SNODGRASS (2 PDFs)
+  - Site: PCI, File: 1571_SNODGRASS_CLARA.pdf
+  - Site: SWI, File: 203_SNODGRASS_SHARON.pdf
+
+Account: SNYDER (2 PDFs)
+  - Site: IPO, File: 1192_SNYDER_DOLORES.pdf
+  - Site: PCI, File: 1729_SNYDER_KATHY.pdf
+
+Account: SPARKS (2 PDFs)
+  - Site: IPO, File: 2856_SPARKS_RITA.pdf
+  - Site: PCI, File: 2760_SPARKS_MARY.pdf
+
+Account: STAJCAR (2 PDFs)
+  - Site: PCI, File: 1707_STAJCAR_JEAN.pdf
+  - Site: PCI, File: 1709_STAJCAR_GERALD.pdf
+
+Account: STAPLETON (3 PDFs)
+  - Site: SWI, File: 2177_STAPLETON_LINDA.pdf
+  - Site: SWI, File: 2178_STAPLETON_MERRY.pdf
+  - Site: SWI, File: 2179_STAPLETON_DIANE.pdf
+
+Account: STEVENSON (2 PDFs)
+  - Site: PCI, File: 1006_STEVENSON_ALAN.pdf
+  - Site: PCI, File: 1326_STEVENSON_JOAN.pdf
+
+Account: STEWART (4 PDFs)
+  - Site: PCI, File: 1148_STEWART_SHARON.pdf
+  - Site: PCI, File: 1387_STEWART_THEODORE.pdf
+  - Site: PCI, File: 2039_STEWART_STEVEN.pdf
+  - Site: SWI, File: 1742_STEWART_JAMES.pdf
+
+Account: STOKES (2 PDFs)
+  - Site: SWI, File: 1376_STOKES_BARBARA.pdf
+  - Site: SWI, File: 1377_STOKES_BILLY.pdf
+
+Account: STUART (2 PDFs)
+  - Site: SWI, File: 1111_STUART_CHERYL.pdf
+  - Site: SWI, File: 1264_STUART_JAMES.pdf
+
+Account: SULLIVAN (2 PDFs)
+  - Site: IPO, File: 1181_SULLIVAN_CHARLES.pdf
+  - Site: PCI, File: 848_SULLIVAN_KATHRYN.pdf
+
+Account: TAWZER (2 PDFs)
+  - Site: SWI, File: 1702_TAWZER_CHARLES.pdf
+  - Site: SWI, File: 1703_TAWZER_DELORES.pdf
+
+Account: TAYLOR (5 PDFs)
+  - Site: IPO, File: 1261_TAYLOR_MARY.pdf
+  - Site: IPO, File: 3060_TAYLOR_WILLIAM.pdf
+  - Site: PCI, File: 2525_TAYLOR_WILLIAM.pdf
+  - Site: SWI, File: 2808_TAYLOR_BERDEL.pdf
+  - Site: SWI, File: 3051_TAYLOR_IRWIN.pdf
+
+Account: THOMAS (11 PDFs)
+  - Site: IPO, File: 1339_THOMAS_MARTIN.pdf
+  - Site: IPO, File: 2107_THOMAS_VICTORIA.pdf
+  - Site: IPO, File: 590_THOMAS_RICHARD.pdf
+  - Site: PCI, File: 1243_THOMAS_COLLEEN.pdf
+  - Site: PCI, File: 2400_THOMAS_RANDY.pdf
+  - Site: PCI, File: 2472_THOMAS_PHYLLIS.pdf
+  - Site: PCI, File: 2743_THOMAS_CHERYL.pdf
+  - Site: SWI, File: 2676_THOMAS_JETSON.pdf
+  - Site: SWI, File: 389_THOMAS_LINDA.pdf
+  - Site: SWI, File: 723_THOMAS_JUNE.pdf
+  - Site: SWI, File: 953_THOMAS_SANDRA.pdf
+
+Account: THOMPSON (6 PDFs)
+  - Site: IPO, File: 1771_THOMPSON_DARLINE.pdf
+  - Site: IPO, File: 1882_THOMPSON_KATHY.pdf
+  - Site: SWI, File: 2280_THOMPSON_MICHAEL.pdf
+  - Site: SWI, File: 2508_THOMPSON_DOUGLAS.pdf
+  - Site: SWI, File: 381_THOMPSON_GARY.pdf
+  - Site: SWI, File: 556_THOMPSON_TIMOTHY.pdf
+
+Account: TUNNELL (2 PDFs)
+  - Site: SWI, File: 1950_TUNNELL_LARRY.pdf
+  - Site: SWI, File: 1951_TUNNELL_LAVONNE.pdf
+
+Account: TURNER (4 PDFs)
+  - Site: IPO, File: 572_TURNER_JOLENE.pdf
+  - Site: PCI, File: 1811_TURNER_LYNNIS.pdf
+  - Site: PCI, File: 3094_TURNER_SUSAN.pdf
+  - Site: SWI, File: 2832_TURNER_ESTHER.pdf
+
+Account: TYLER (2 PDFs)
+  - Site: IPO, File: 176_TYLER_CLARENCE.pdf
+  - Site: IPO, File: 864_TYLER__III_CLARENCE.pdf
+
+Account: UNDERWOOD (2 PDFs)
+  - Site: IPO, File: 1318_UNDERWOOD_MARK.pdf
+  - Site: SWI, File: 1763_UNDERWOOD_JANE.pdf
+
+Account: VULGAMOTT (2 PDFs)
+  - Site: PCI, File: 1957_VULGAMOTT_SHELIA.pdf
+  - Site: PCI, File: 1958_VULGAMOTT_LESLIE.pdf
+
+Account: WAGNER (2 PDFs)
+  - Site: PCI, File: 1342_WAGNER_DANNY.pdf
+  - Site: SWI, File: 1199_WAGNER_MILDRED.pdf
+
+Account: WALKER (7 PDFs)
+  - Site: IPO, File: 1378_WALKER_RICHENDA.pdf
+  - Site: IPO, File: 1599_WALKER_RICHARD.pdf
+  - Site: IPO, File: 1920_WALKER_GERTRUDE.pdf
+  - Site: PCI, File: 2068_WALKER_CAROL.pdf
+  - Site: SWI, File: 100_WALKER_MARGARET.pdf
+  - Site: SWI, File: 2550_WALKER_ARBUTUS.pdf
+  - Site: SWI, File: 503_WALKER_RICHENDA.pdf
+
+Account: WALLACE (2 PDFs)
+  - Site: IPO, File: 1351_WALLACE_SHIRLEY.pdf
+  - Site: IPO, File: 1505_WALLACE_RICHARD.pdf
+
+Account: WALLS (2 PDFs)
+  - Site: IPO, File: 1101_WALLS_SHEILA.pdf
+  - Site: PCI, File: 2761_WALLS_DAVID.pdf
+
+Account: WARREN (3 PDFs)
+  - Site: PCI, File: 2670_WARREN_JIMMY.pdf
+  - Site: PCI, File: 2671_WARREN_KAREN.pdf
+  - Site: SWI, File: 596_WARREN_HELEN.pdf
+
+Account: WATERS (3 PDFs)
+  - Site: PCI, File: 3038_WATERS_JAMES.pdf
+  - Site: SWI, File: 1598_WATERS_BONITA.pdf
+  - Site: SWI, File: 1600_WATERS_ROGER.pdf
+
+Account: WATSON (2 PDFs)
+  - Site: PCI, File: 1554_WATSON_STEVEN.pdf
+  - Site: SWI, File: 1294_WATSON_FREDERICK.pdf
+
+Account: WATTS (2 PDFs)
+  - Site: PCI, File: 1604_WATTS_JOYCE.pdf
+  - Site: SWI, File: 1231_WATTS_GARY.pdf
+
+Account: WEAVER (2 PDFs)
+  - Site: SWI, File: 1093_WEAVER_DONNA.pdf
+  - Site: SWI, File: 2711_WEAVER_DAISY.pdf
+
+Account: WEBSTER (3 PDFs)
+  - Site: SWI, File: 1646_WEBSTER_JR_ALBERT.pdf
+  - Site: SWI, File: 2126_WEBSTER_JAMES.pdf
+  - Site: SWI, File: 413_WEBSTER_TERESA.pdf
+
+Account: WHEELER (2 PDFs)
+  - Site: IPO, File: 205_WHEELER_JOAN.pdf
+  - Site: IPO, File: 2522_WHEELER_DIANE.pdf
+
+Account: WHITE (4 PDFs)
+  - Site: PCI, File: 1324_WHITE_ORDIE.pdf
+  - Site: SWI, File: 1271_WHITE_CARMEN.pdf
+  - Site: SWI, File: 1938_WHITE_BRENDA.pdf
+  - Site: SWI, File: 2023_WHITE_ROBERT.pdf
+
+Account: WHITLEY (2 PDFs)
+  - Site: IPO, File: 1792_WHITLEY_JAMES.pdf
+  - Site: IPO, File: 851_WHITLEY_DOROTHY.pdf
+
+Account: WILLIAMS (13 PDFs)
+  - Site: IPO, File: 1240_WILLIAMS_GERONIMO.pdf
+  - Site: IPO, File: 1277_WILLIAMS_GARY.pdf
+  - Site: IPO, File: 195_WILLIAMS_LETHA.pdf
+  - Site: IPO, File: 1990_WILLIAMS_EDWARD.pdf
+  - Site: PCI, File: 1575_WILLIAMS_SHIRLEY.pdf
+  - Site: PCI, File: 1923_WILLIAMS_MICHAEL_J.pdf
+  - Site: PCI, File: 2085_WILLIAMS_LASHAI.pdf
+  - Site: PCI, File: 2962_WILLIAMS_MICHAEL_A.pdf
+  - Site: PCI, File: 2968_WILLIAMS_DEBRA.pdf
+  - Site: PCI, File: 3107_WILLIAMS_DIANA.pdf
+  - Site: PCI, File: 972_WILLIAMS_RALPH.pdf
+  - Site: SWI, File: 3128_WILLIAMS_ROSEMARIE.pdf
+  - Site: SWI, File: 439_WILLIAMS_ANN.pdf
+
+Account: WILSON (5 PDFs)
+  - Site: IPO, File: 2011_WILSON_DONNA.pdf
+  - Site: IPO, File: 2338_WILSON_GRAHAM.pdf
+  - Site: IPO, File: 2499_WILSON_SANDRA.pdf
+  - Site: IPO, File: 2669_WILSON_ERIKA.pdf
+  - Site: SWI, File: 2331_WILSON_CONSTANCE.pdf
+
+Account: WOOD (2 PDFs)
+  - Site: IPO, File: 950_WOOD_JOYCE.pdf
+  - Site: PCI, File: 1867_WOOD_CAROL.pdf
+
+Account: WOODS (3 PDFs)
+  - Site: PCI, File: 1142_WOODS_MARSHA.pdf
+  - Site: PCI, File: 2167_WOODS_LINDA.pdf
+  - Site: PCI, File: 3096_WOODS_TONY.pdf
+
+Account: WRIGHT (3 PDFs)
+  - Site: IPO, File: 547_WRIGHT_ROBERT.pdf
+  - Site: PCI, File: 2829_WRIGHT_RHODA.pdf
+  - Site: PCI, File: 689_WRIGHT_DONNOL.pdf
+
+========================================
+
+
+========== DUPLICATE CONTENT ==========
+No duplicate content found.
+=======================================
+
+
+========== END OF REPORT ==========
